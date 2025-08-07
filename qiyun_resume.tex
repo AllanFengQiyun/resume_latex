@@ -1,0 +1,90 @@
+
+\documentclass[11pt]{article}
+
+% -------------------- Packages --------------------
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{array}
+\usepackage{ifthen}
+
+% -------------------- Formatting --------------------
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=*, topsep=2pt, itemsep=2pt,after=\vspace{4pt}}
+\renewcommand\labelitemi{--}
+\titleformat{\section}{\large\bfseries\uppercase}{\thesection}{0.5em}{}
+
+% -------------------- Helper macros --------------------
+\newcommand{\header}[3]{%
+  {\LARGE \textbf{#1}}\par
+  \vspace{4pt}
+  \normalsize #2 \quad|\quad #3\par
+  \vspace{8pt}\hrule\vspace{6pt}
+}
+
+\newcommand{\entry}[4]{% role, org, dates, location
+  \textbf{#1} \hfill \textit{#3}\\
+  #2 \hfill #4\\[-2pt]
+}
+
+\newcommand{\eduentry}[4]{% degree, school, dates, notes
+  \textbf{#1}, #2 \hfill \textit{#3}\\
+  #4\\[-2pt]
+}
+
+% -------------------- Document --------------------
+\begin{document}
+
+% ----- Header -----
+\header{Qiyun Feng}{Ottawa, ON}{\href{mailto:fengqiyun123@hotmail.com}{fengqiyun123@hotmail.com} \;|\;
+\href{https://www.linkedin.com/in/qiyun-feng-00427347}{linkedin.com/in/qiyun-feng-00427347}}
+
+% ----- Summary -----
+\section*{Summary}
+Data scientist in the Canadian public service with 4+ years of experience building automated reporting pipelines and cloud infrastructure. Reduced refresh cycles for 40+ dashboards, standardized SQL/YAML reporting, and maintained zero critical incidents across 18 months of AWS operations. Focus areas include NLP/LLMs, data engineering, and scalable analytics platforms.
+
+% ----- Skills -----
+\section*{Skills}
+\textbf{Programming/Tools:} Python, R, Java, SQL, YAML, VBA \\
+\textbf{Cloud \& DevOps:} AWS (EC2, S3, Glue, Lambda, IAM, CloudWatch, CodeCommit), Linux, Git \\
+\textbf{BI \& Analytics:} Power BI, Power Query, Power Pivot, Excel, Salesforce, IBM Cognos \\
+\textbf{Methods:} ETL design, Data lake architecture, KPI design, Lean Six Sigma
+
+% ----- Experience -----
+\section*{Experience}
+
+\entry{Data Scientist}{Innovation, Science and Economic Development Canada (ISED)}{Jan 2022 -- Present}{Ottawa, ON}
+\begin{itemize}
+  \item Automated 40+ recurring performance dashboards with Python and AWS Glue; cut refresh time and freed analyst hours each month.
+  \item Codified a department-wide SQL/YAML reporting standard to ensure consistency and reuse.
+  \item Designed an S3-based data lake and optimized Glue ETL jobs for reliability and cost.
+  \item Published an executive KPI board viewed 1k+ times per quarter, informing budget reallocations.
+  \item Maintained CloudWatch alarms and Lambda backups with zero critical incidents over 18 months.
+\end{itemize}
+
+\entry{Corporate Accounting Officer}{House of Commons of Canada}{Feb 2017 -- Jan 2022}{Ottawa, ON}
+\begin{itemize}
+  \item Built a VBA macro suite to generate daily budget-variance reports in 5 minutes (down from 45), saving 200 staff-hours/year.
+  \item Developed PDF e-forms integrated with UNIT4, reducing paper usage 80\% and cutting data-entry errors 35\%.
+  \item Audited \$60M in annual transactions; external review confirmed full compliance with Treasury Board policy.
+  \item Led a Lean Six Sigma review removing four approval steps; invoice cycle time dropped from 14 to 5 days.
+  \item Monitored budgets for 15 cost centres and escalated variances above 5\% to finance leadership.
+\end{itemize}
+
+% ----- Education -----
+\section*{Education}
+\eduentry{Master's Degree, Digital Transformation and Innovation}{University of Ottawa}{Sep 2023 -- 2025}{In progress}
+\eduentry{B.Com., Business Technology Management}{University of Ottawa}{Sep 2021 -- Apr 2023}{}
+\eduentry{CPA Program Coursework}{CPA Canada}{2019 -- 2020}{}
+\eduentry{B.A., Accounting}{Telfer School of Management, University of Ottawa}{2011 -- 2016}{}
+
+% ----- Certifications & Languages -----
+\section*{Certifications}
+Google Data Analytics Professional Certificate
+
+\section*{Languages}
+Chinese (Native/Bilingual) \quad|\quad English (Native/Bilingual) \quad|\quad French (Professional) \quad|\quad Japanese (Elementary)
+
+\end{document}
